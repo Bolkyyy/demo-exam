@@ -1,5 +1,5 @@
 import openpyxl
-from connection import get_connection
+from backend.db.connection import get_connection
 
 book = openpyxl.open("files/Users_import.xlsx", read_only=True)
 

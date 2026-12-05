@@ -1,11 +1,62 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Каталог</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
-    
+    <header class="header">
+        <h1>Чудо обувь</h1>
+        <p>Каталог товаров</p>
+    </header>
+
+    <form class="catalog-controls" action="/" method="get">
+    <label>
+        Поиск
+        <input
+            type="search"
+            name="search"
+            placeholder="Название или описание"
+        >
+    </label>
+
+    <label>
+        Категория
+        <select name="category">
+            <option value="">Все категории</option>
+            <option value="Детская обувь">Детская обувь</option>
+            <option value="Женская обувь">Женская обувь</option>
+            <option value="Мужская обувь">Мужская обувь</option>
+        </select>
+    </label>
+
+    <label>
+        Сортировка
+        <select name="sort">
+            <option value="">Без сортировки</option>
+            <option value="price_asc">Сначала дешевле</option>
+            <option value="price_desc">Сначала дороже</option>
+        </select>
+    </label>
+
+    <button type="submit">Применить</button>
+</form>
+
+    <main class="catalog">
+        <article class="product-card">
+            <img class="product-card-image" 
+                src="{{ url_for('static', filename='images/picture.png') }}" 
+                alt="Фото товара">
+
+            <div class="product-card-info">
+                <h2>{{ product_name }}</h2>
+                <p>Производитель: Малыш-Спорт</p>
+                <p>Цена: 2190 ₽</p>
+                <p>В наличии: 20 пар</p>
+            </div>
+        </article>
+    </main>
 </body>
 </html>

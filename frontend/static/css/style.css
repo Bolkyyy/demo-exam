@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    color: #222;
+}
+
+.header,
+.catalog {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.header {
+    margin-bottom: 24px;
+}
+
+.product-card {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+}
+
+.product-card-image {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.product-card-info h2 {
+    margin-top: 0;
+}
+
+.catalog-controls {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 16px;
+    max-width: 1000px;
+    margin: 0 auto 24px;
+}
+
+.catalog-controls label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+    min-width: 180px;
+    font-size: 14px;
+}
+
+.catalog-controls input,
+.catalog-controls select,
+.catalog-controls button {
+    box-sizing: border-box;
+    min-height: 42px;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.catalog-controls input,
+.catalog-controls select {
+    width: 100%;
+    background: white;
+    color: #222;
+}
+
+.catalog-controls button {
+    background: #263b50;
+    border-color: #263b50;
+    color: white;
+    cursor: pointer;
+}
+
+.catalog-controls button:hover {
+    background: #385571;
+}
+
+.catalog-controls input:focus,
+.catalog-controls select:focus,
+.catalog-controls button:focus-visible {
+    outline: 2px solid #507fa8;
+    outline-offset: 2px;
+}
